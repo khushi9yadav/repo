@@ -1,0 +1,3 @@
+https://phoenixnap.com/kb/install-spark-on-windows-10
+val x =sc.textFile("sptest.txt")
+x.take(3).foreach(println)

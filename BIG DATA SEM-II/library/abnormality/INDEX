@@ -1,0 +1,4 @@
+generate_correlated_matrix
+                        Generate a matrix of correlated variables
+overall_abnormality     Measure a Subject's Abnormality with Respect to
+                        a Reference Population

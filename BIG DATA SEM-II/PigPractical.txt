@@ -1,0 +1,13 @@
+https://www.geeksforgeeks.org/apache-pig-installation-on-windows-and-case-study/
+
+
+
+
++++++++
+agriculture= LOAD 'E:/Rajdeep/bigdatapract/dataset/crop_production.csv' using PigStorage (',') 
+        as ( State_Name:chararray , District_Name:chararray , Crop_Year:int , 
+        Season:chararray , Crop:chararray , Area:int , Production:int ) ;
+
+
+++++++++++++++++++++++++
+STORE statewisecrop INTO 'E:/Rajdeep/bigdatapract/dataset/statewiseoutput';
